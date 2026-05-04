@@ -1,0 +1,2597 @@
+{
+  "abi-dalzim's horrid wilting": {
+    "school": "Necromancy",
+    "level": 8,
+    "ritual": "False"
+  },
+  "absorb elements": {
+    "school": "Abjuration",
+    "level": 1,
+    "ritual": "False"
+  },
+  "acid splash": {
+    "school": "Conjuration",
+    "level": 0,
+    "ritual": "False"
+  },
+  "aganazzar's scorcher": {
+    "school": "Evocation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "aid": {
+    "school": "Abjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "air bubble": {
+    "school": "Conjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "alarm": {
+    "school": "Abjuration",
+    "level": 1,
+    "ritual": "True"
+  },
+  "alter self": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "animal friendship": {
+    "school": "Enchantment",
+    "level": 1,
+    "ritual": "False"
+  },
+  "animal messenger": {
+    "school": "Enchantment",
+    "level": 2,
+    "ritual": "True"
+  },
+  "animal shapes": {
+    "school": "Transmutation",
+    "level": 8,
+    "ritual": "False"
+  },
+  "animate dead": {
+    "school": "Necromancy",
+    "level": 3,
+    "ritual": "False"
+  },
+  "animate objects": {
+    "school": "Transmutation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "antilife shell": {
+    "school": "Abjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "antimagic field": {
+    "school": "Abjuration",
+    "level": 8,
+    "ritual": "False"
+  },
+  "antipathy/sympathy": {
+    "school": "Enchantment",
+    "level": 8,
+    "ritual": "False"
+  },
+  "arcane eye": {
+    "school": "Divination",
+    "level": 4,
+    "ritual": "False"
+  },
+  "arcane gate": {
+    "school": "Conjuration",
+    "level": 6,
+    "ritual": "False"
+  },
+  "arcane lock": {
+    "school": "Abjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "armor of agathys": {
+    "school": "Abjuration",
+    "level": 1,
+    "ritual": "False"
+  },
+  "arms of hadar": {
+    "school": "Conjuration",
+    "level": 1,
+    "ritual": "False"
+  },
+  "ashardalon's stride": {
+    "school": "Transmutation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "astral projection": {
+    "school": "Necromancy",
+    "level": 9,
+    "ritual": "False"
+  },
+  "augury": {
+    "school": "Divination",
+    "level": 2,
+    "ritual": "True"
+  },
+  "aura of life": {
+    "school": "Abjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "aura of purity": {
+    "school": "Abjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "aura of vitality": {
+    "school": "Evocation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "awaken": {
+    "school": "Transmutation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "bane": {
+    "school": "Enchantment",
+    "level": 1,
+    "ritual": "False"
+  },
+  "banishing smite": {
+    "school": "Abjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "banishment": {
+    "school": "Abjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "barkskin": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "beacon of hope": {
+    "school": "Abjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "beast bond": {
+    "school": "Divination",
+    "level": 1,
+    "ritual": "False"
+  },
+  "beast sense": {
+    "school": "Divination",
+    "level": 2,
+    "ritual": "True"
+  },
+  "bestow curse": {
+    "school": "Necromancy",
+    "level": 3,
+    "ritual": "False"
+  },
+  "bigby's hand": {
+    "school": "Evocation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "blade barrier": {
+    "school": "Evocation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "blade ward": {
+    "school": "Abjuration",
+    "level": 0,
+    "ritual": "False"
+  },
+  "blade of disaster": {
+    "school": "Conjuration",
+    "level": 9,
+    "ritual": "False"
+  },
+  "bless": {
+    "school": "Enchantment",
+    "level": 1,
+    "ritual": "False"
+  },
+  "blight": {
+    "school": "Necromancy",
+    "level": 4,
+    "ritual": "False"
+  },
+  "blinding smite": {
+    "school": "Evocation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "blindness/deafness": {
+    "school": "Necromancy",
+    "level": 2,
+    "ritual": "False"
+  },
+  "blink": {
+    "school": "Transmutation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "blur": {
+    "school": "Illusion",
+    "level": 2,
+    "ritual": "False"
+  },
+  "bones of the earth": {
+    "school": "Transmutation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "booming blade": {
+    "school": "Evocation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "borrowed knowledge": {
+    "school": "Divination",
+    "level": 2,
+    "ritual": "False"
+  },
+  "branding smite": {
+    "school": "Evocation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "burning hands": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "call lightning": {
+    "school": "Conjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "calm emotions": {
+    "school": "Enchantment",
+    "level": 2,
+    "ritual": "False"
+  },
+  "catapult": {
+    "school": "Transmutation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "catnap": {
+    "school": "Enchantment",
+    "level": 3,
+    "ritual": "False"
+  },
+  "cause fear": {
+    "school": "Necromancy",
+    "level": 1,
+    "ritual": "False"
+  },
+  "ceremony": {
+    "school": "Abjuration",
+    "level": 1,
+    "ritual": "True"
+  },
+  "chain lightning": {
+    "school": "Evocation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "chaos bolt": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "charm monster": {
+    "school": "Enchantment",
+    "level": 4,
+    "ritual": "False"
+  },
+  "charm person": {
+    "school": "Enchantment",
+    "level": 1,
+    "ritual": "False"
+  },
+  "chill touch": {
+    "school": "Necromancy",
+    "level": 0,
+    "ritual": "False"
+  },
+  "chromatic orb": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "circle of death": {
+    "school": "Necromancy",
+    "level": 6,
+    "ritual": "False"
+  },
+  "circle of power": {
+    "school": "Abjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "clairvoyance": {
+    "school": "Divination",
+    "level": 3,
+    "ritual": "False"
+  },
+  "clone": {
+    "school": "Necromancy",
+    "level": 8,
+    "ritual": "False"
+  },
+  "cloud of daggers": {
+    "school": "Conjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "cloudkill": {
+    "school": "Conjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "color spray": {
+    "school": "Illusion",
+    "level": 1,
+    "ritual": "False"
+  },
+  "command": {
+    "school": "Enchantment",
+    "level": 1,
+    "ritual": "False"
+  },
+  "commune": {
+    "school": "Divination",
+    "level": 5,
+    "ritual": "True"
+  },
+  "commune with nature": {
+    "school": "Divination",
+    "level": 5,
+    "ritual": "True"
+  },
+  "compelled duel": {
+    "school": "Enchantment",
+    "level": 1,
+    "ritual": "False"
+  },
+  "comprehend languages": {
+    "school": "Divination",
+    "level": 1,
+    "ritual": "True"
+  },
+  "compulsion": {
+    "school": "Enchantment",
+    "level": 4,
+    "ritual": "False"
+  },
+  "cone of cold": {
+    "school": "Evocation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "confusion": {
+    "school": "Enchantment",
+    "level": 4,
+    "ritual": "False"
+  },
+  "conjure animals": {
+    "school": "Conjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "conjure barrage": {
+    "school": "Conjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "conjure celestial": {
+    "school": "Conjuration",
+    "level": 7,
+    "ritual": "False"
+  },
+  "conjure elemental": {
+    "school": "Conjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "conjure fey": {
+    "school": "Conjuration",
+    "level": 6,
+    "ritual": "False"
+  },
+  "conjure minor elementals": {
+    "school": "Conjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "conjure volley": {
+    "school": "Conjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "conjure woodland beings": {
+    "school": "Conjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "contact other plane": {
+    "school": "Divination",
+    "level": 5,
+    "ritual": "True"
+  },
+  "contagion": {
+    "school": "Necromancy",
+    "level": 5,
+    "ritual": "False"
+  },
+  "contigency": {
+    "school": "Evocation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "continual flame": {
+    "school": "Evocation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "control flames": {
+    "school": "Transmutation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "control water": {
+    "school": "Transmutation",
+    "level": 4,
+    "ritual": "False"
+  },
+  "control weather": {
+    "school": "Transmutation",
+    "level": 8,
+    "ritual": "False"
+  },
+  "control winds": {
+    "school": "Transmutation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "cordon of arrows": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "counterspell": {
+    "school": "Abjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "create bonfire": {
+    "school": "Conjuration",
+    "level": 0,
+    "ritual": "False"
+  },
+  "create food and water": {
+    "school": "Conjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "create homunculus": {
+    "school": "Transmutation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "create magen": {
+    "school": "Transmutation",
+    "level": 7,
+    "ritual": "False"
+  },
+  "create spelljamming helm": {
+    "school": "Transmutation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "create undead": {
+    "school": "Necromancy",
+    "level": 6,
+    "ritual": "False"
+  },
+  "create or destroy water": {
+    "school": "Transmutation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "creation": {
+    "school": "Illusion",
+    "level": 5,
+    "ritual": "False"
+  },
+  "crown of madness": {
+    "school": "Enchantment",
+    "level": 2,
+    "ritual": "False"
+  },
+  "crown of stars": {
+    "school": "Evocation",
+    "level": 7,
+    "ritual": "False"
+  },
+  "crusader's mantle": {
+    "school": "Evocation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "cure wounds": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "dancing lights": {
+    "school": "Evocation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "danse macabre": {
+    "school": "Necromancy",
+    "level": 5,
+    "ritual": "False"
+  },
+  "dark star": {
+    "school": "Evocation",
+    "level": 8,
+    "ritual": "False"
+  },
+  "darkness": {
+    "school": "Evocation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "darkvision": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "dawn": {
+    "school": "Evocation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "daylight": {
+    "school": "Evocation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "death ward": {
+    "school": "Abjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "delayed blast fireball": {
+    "school": "Evocation",
+    "level": 7,
+    "ritual": "False"
+  },
+  "demiplane": {
+    "school": "Conjuration",
+    "level": 8,
+    "ritual": "False"
+  },
+  "destructive wave": {
+    "school": "Evocation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "detect evil and good": {
+    "school": "Divination",
+    "level": 1,
+    "ritual": "False"
+  },
+  "detect magic": {
+    "school": "Divination",
+    "level": 1,
+    "ritual": "True"
+  },
+  "detect poison and disease": {
+    "school": "Divination",
+    "level": 1,
+    "ritual": "True"
+  },
+  "detect thoughts": {
+    "school": "Divination",
+    "level": 2,
+    "ritual": "False"
+  },
+  "dimension door": {
+    "school": "Conjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "disguise self": {
+    "school": "Illusion",
+    "level": 1,
+    "ritual": "False"
+  },
+  "disintegrate": {
+    "school": "Transmutation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "dispel evil and good": {
+    "school": "Transmutation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "dispel magic": {
+    "school": "Abjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "dissonant whispers": {
+    "school": "Enchantment",
+    "level": 1,
+    "ritual": "False"
+  },
+  "distort value": {
+    "school": "Illusion",
+    "level": 1,
+    "ritual": "False"
+  },
+  "divination": {
+    "school": "Divination",
+    "level": 4,
+    "ritual": "True"
+  },
+  "divine favor": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "divine word": {
+    "school": "Evocation",
+    "level": 7,
+    "ritual": "False"
+  },
+  "dominate beast": {
+    "school": "Enchantment",
+    "level": 4,
+    "ritual": "False"
+  },
+  "dominate monster": {
+    "school": "Enchantment",
+    "level": 8,
+    "ritual": "False"
+  },
+  "dominate person": {
+    "school": "Enchantment",
+    "level": 5,
+    "ritual": "False"
+  },
+  "draconic transformation": {
+    "school": "Transmutation",
+    "level": 7,
+    "ritual": "False"
+  },
+  "dragon's breath": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "drawmij's instant summons": {
+    "school": "Conjuration",
+    "level": 6,
+    "ritual": "True"
+  },
+  "dream": {
+    "school": "Illusion",
+    "level": 5,
+    "ritual": "False"
+  },
+  "dream of the blue veil": {
+    "school": "Conjuration",
+    "level": 7,
+    "ritual": "False"
+  },
+  "druid grove": {
+    "school": "Abjuration",
+    "level": 6,
+    "ritual": "False"
+  },
+  "druidcraft": {
+    "school": "Transmutation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "dust devil": {
+    "school": "Conjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "earth tremor": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "earthbind": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "earthquake": {
+    "school": "Evocation",
+    "level": 8,
+    "ritual": "False"
+  },
+  "eldritch blast": {
+    "school": "Evocation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "elemental bane": {
+    "school": "Transmutation",
+    "level": 4,
+    "ritual": "False"
+  },
+  "elemental weapon": {
+    "school": "Transmutation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "encode thoughts": {
+    "school": "Enchantment",
+    "level": 0,
+    "ritual": "False"
+  },
+  "enemies abound": {
+    "school": "Enchantment",
+    "level": 3,
+    "ritual": "False"
+  },
+  "enervation": {
+    "school": "Necromancy",
+    "level": 5,
+    "ritual": "False"
+  },
+  "enhance ability": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "enlarge/reduce": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "ensnaring strike": {
+    "school": "Conjuration",
+    "level": 1,
+    "ritual": "False"
+  },
+  "entangle": {
+    "school": "Conjuration",
+    "level": 1,
+    "ritual": "False"
+  },
+  "enthrall": {
+    "school": "Enchantment",
+    "level": 2,
+    "ritual": "False"
+  },
+  "erupting earth": {
+    "school": "Transmutation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "etherealness": {
+    "school": "Transmutation",
+    "level": 7,
+    "ritual": "False"
+  },
+  "evard's black tentacles": {
+    "school": "Conjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "expeditious retreat": {
+    "school": "Transmutation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "eyebite": {
+    "school": "Necromancy",
+    "level": 6,
+    "ritual": "False"
+  },
+  "fabricate": {
+    "school": "Transmutation",
+    "level": 4,
+    "ritual": "False"
+  },
+  "faerie fire": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "false life": {
+    "school": "Necromancy",
+    "level": 1,
+    "ritual": "False"
+  },
+  "far step": {
+    "school": "Conjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "fast friends": {
+    "school": "Enchantment",
+    "level": 3,
+    "ritual": "False"
+  },
+  "fear": {
+    "school": "Illusion",
+    "level": 3,
+    "ritual": "False"
+  },
+  "feather fall": {
+    "school": "Transmutation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "feeblemind": {
+    "school": "Enchantment",
+    "level": 8,
+    "ritual": "False"
+  },
+  "feign death": {
+    "school": "Necromancy",
+    "level": 3,
+    "ritual": "True"
+  },
+  "find familiar": {
+    "school": "Conjuration",
+    "level": 1,
+    "ritual": "True"
+  },
+  "find greater steed": {
+    "school": "Conjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "find steed": {
+    "school": "Conjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "find traps": {
+    "school": "Divination",
+    "level": 2,
+    "ritual": "False"
+  },
+  "find the path": {
+    "school": "Divination",
+    "level": 6,
+    "ritual": "False"
+  },
+  "finger of death": {
+    "school": "Necromancy",
+    "level": 7,
+    "ritual": "False"
+  },
+  "fire bolt": {
+    "school": "Evocation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "fire shield": {
+    "school": "Evocation",
+    "level": 4,
+    "ritual": "False"
+  },
+  "fire storm": {
+    "school": "Evocation",
+    "level": 7,
+    "ritual": "False"
+  },
+  "fireball": {
+    "school": "Evocation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "fizban's platinum shield": {
+    "school": "Abjuration",
+    "level": 6,
+    "ritual": "False"
+  },
+  "flame arrows": {
+    "school": "Transmutation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "flame blade": {
+    "school": "Evocation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "flame strike": {
+    "school": "Evocation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "flaming sphere": {
+    "school": "Conjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "flesh to stone": {
+    "school": "Transmutation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "flock of familiars": {
+    "school": "Conjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "fly": {
+    "school": "Transmutation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "fog cloud": {
+    "school": "Conjuration",
+    "level": 1,
+    "ritual": "False"
+  },
+  "forbiddance": {
+    "school": "Abjuration",
+    "level": 6,
+    "ritual": "True"
+  },
+  "forcecage": {
+    "school": "Evocation",
+    "level": 7,
+    "ritual": "False"
+  },
+  "foresight": {
+    "school": "Divination",
+    "level": 9,
+    "ritual": "False"
+  },
+  "fortune's favor": {
+    "school": "Divination",
+    "level": 2,
+    "ritual": "False"
+  },
+  "freedom of movement": {
+    "school": "Abjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "friends": {
+    "school": "Enchantment",
+    "level": 0,
+    "ritual": "False"
+  },
+  "frost fingers": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "frostbite": {
+    "school": "Evocation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "galder's speedy courier": {
+    "school": "Conjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "galder's tower": {
+    "school": "Conjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "gaseous form": {
+    "school": "Transmutation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "gate": {
+    "school": "Conjuration",
+    "level": 9,
+    "ritual": "False"
+  },
+  "geas": {
+    "school": "Enchantment",
+    "level": 5,
+    "ritual": "False"
+  },
+  "gentle repose": {
+    "school": "Necromancy",
+    "level": 2,
+    "ritual": "True"
+  },
+  "giant insect": {
+    "school": "Transmutation",
+    "level": 4,
+    "ritual": "False"
+  },
+  "gift of alacrity": {
+    "school": "Divination",
+    "level": 1,
+    "ritual": "False"
+  },
+  "gift of gab": {
+    "school": "Enchantment",
+    "level": 2,
+    "ritual": "False"
+  },
+  "glibness": {
+    "school": "Transmutation",
+    "level": 8,
+    "ritual": "False"
+  },
+  "globe of invulnerability": {
+    "school": "Abjuration",
+    "level": 6,
+    "ritual": "False"
+  },
+  "glyph of warding": {
+    "school": "Abjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "goodberry": {
+    "school": "Transmutation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "grasping vine": {
+    "school": "Conjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "gravity fissure": {
+    "school": "Evocation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "gravity sinkhole": {
+    "school": "Evocation",
+    "level": 4,
+    "ritual": "False"
+  },
+  "grease": {
+    "school": "Conjuration",
+    "level": 1,
+    "ritual": "False"
+  },
+  "greater invisibility": {
+    "school": "Illusion",
+    "level": 4,
+    "ritual": "False"
+  },
+  "greater restoration": {
+    "school": "Abjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "green-flame blade": {
+    "school": "Evocation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "guardian of faith": {
+    "school": "Conjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "guardian of nature": {
+    "school": "Transmutation",
+    "level": 4,
+    "ritual": "False"
+  },
+  "guards and wards": {
+    "school": "Abjuration",
+    "level": 6,
+    "ritual": "False"
+  },
+  "guidance": {
+    "school": "Divination",
+    "level": 0,
+    "ritual": "False"
+  },
+  "guiding bolt": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "gust": {
+    "school": "Transmutation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "gust of wind": {
+    "school": "Evocation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "hail of thorns": {
+    "school": "Conjuration",
+    "level": 1,
+    "ritual": "False"
+  },
+  "hallow": {
+    "school": "Evocation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "hallucinatory terrain": {
+    "school": "Illusion",
+    "level": 4,
+    "ritual": "False"
+  },
+  "harm": {
+    "school": "Necromancy",
+    "level": 6,
+    "ritual": "False"
+  },
+  "haste": {
+    "school": "Transmutation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "heal": {
+    "school": "Evocation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "healing spirit": {
+    "school": "Conjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "healing word": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "heat metal": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "hellish rebuke": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "heroes' feast": {
+    "school": "Conjuration",
+    "level": 6,
+    "ritual": "False"
+  },
+  "heroism": {
+    "school": "Enchantment",
+    "level": 1,
+    "ritual": "False"
+  },
+  "hex": {
+    "school": "Enchantment",
+    "level": 1,
+    "ritual": "False"
+  },
+  "hold monster": {
+    "school": "Enchantment",
+    "level": 5,
+    "ritual": "False"
+  },
+  "hold person": {
+    "school": "Enchantment",
+    "level": 2,
+    "ritual": "False"
+  },
+  "holy aura": {
+    "school": "Abjuration",
+    "level": 8,
+    "ritual": "False"
+  },
+  "holy weapon": {
+    "school": "Evocation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "hunger of hadar": {
+    "school": "Conjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "hunter's mark": {
+    "school": "Divination",
+    "level": 1,
+    "ritual": "False"
+  },
+  "hypnotic pattern": {
+    "school": "Illusion",
+    "level": 3,
+    "ritual": "False"
+  },
+  "ice knife": {
+    "school": "Conjuration",
+    "level": 1,
+    "ritual": "False"
+  },
+  "ice storm": {
+    "school": "Evocation",
+    "level": 4,
+    "ritual": "False"
+  },
+  "identify": {
+    "school": "Divination",
+    "level": 1,
+    "ritual": "True"
+  },
+  "illusory dragon": {
+    "school": "Illusion",
+    "level": 8,
+    "ritual": "False"
+  },
+  "illusory script": {
+    "school": "Illusion",
+    "level": 1,
+    "ritual": "True"
+  },
+  "immolation": {
+    "school": "Evocation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "immovable object": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "imprisonment": {
+    "school": "Abjuration",
+    "level": 9,
+    "ritual": "False"
+  },
+  "incendiary cloud": {
+    "school": "Conjuration",
+    "level": 8,
+    "ritual": "False"
+  },
+  "incite greed": {
+    "school": "Enchantment",
+    "level": 3,
+    "ritual": "False"
+  },
+  "infernal calling": {
+    "school": "Conjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "infestation": {
+    "school": "Conjuration",
+    "level": 0,
+    "ritual": "False"
+  },
+  "inflict wounds": {
+    "school": "Necromancy",
+    "level": 1,
+    "ritual": "False"
+  },
+  "insect plague": {
+    "school": "Conjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "intellect fortress": {
+    "school": "Abjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "investiture of flame": {
+    "school": "Transmutation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "investiture of ice": {
+    "school": "Transmutation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "investiture of stone": {
+    "school": "Transmutation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "investiture of wind": {
+    "school": "Transmutation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "invisibility": {
+    "school": "Illusion",
+    "level": 2,
+    "ritual": "False"
+  },
+  "invulnerability": {
+    "school": "Abjuration",
+    "level": 9,
+    "ritual": "False"
+  },
+  "jim's glowing coin": {
+    "school": "Enchantment",
+    "level": 2,
+    "ritual": "False"
+  },
+  "jim's magic missile": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "jump": {
+    "school": "Transmutation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "kinetic jaunt": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "knock": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "legend lore": {
+    "school": "Divination",
+    "level": 5,
+    "ritual": "False"
+  },
+  "leomund's secret chest": {
+    "school": "Conjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "leomund's tiny hut": {
+    "school": "Evocation",
+    "level": 3,
+    "ritual": "True"
+  },
+  "lesser restoration": {
+    "school": "Abjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "levitate": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "life transference": {
+    "school": "Necromancy",
+    "level": 3,
+    "ritual": "False"
+  },
+  "light": {
+    "school": "Evocation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "lightning arrow": {
+    "school": "Transmutation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "lightning bolt": {
+    "school": "Evocation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "lightning lure": {
+    "school": "Evocation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "locate animals or plants": {
+    "school": "Divination",
+    "level": 2,
+    "ritual": "True"
+  },
+  "locate creature": {
+    "school": "Divination",
+    "level": 4,
+    "ritual": "False"
+  },
+  "locate object": {
+    "school": "Divination",
+    "level": 2,
+    "ritual": "False"
+  },
+  "longstrider": {
+    "school": "Transmutation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "maddening darkness": {
+    "school": "Evocation",
+    "level": 8,
+    "ritual": "False"
+  },
+  "maelstrom": {
+    "school": "Evocation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "mage armor": {
+    "school": "Abjuration",
+    "level": 1,
+    "ritual": "False"
+  },
+  "mage hand": {
+    "school": "Conjuration",
+    "level": 0,
+    "ritual": "False"
+  },
+  "magic circle": {
+    "school": "Abjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "magic jar": {
+    "school": "Necromancy",
+    "level": 6,
+    "ritual": "False"
+  },
+  "magic missile": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "magic mouth": {
+    "school": "Illusion",
+    "level": 2,
+    "ritual": "True"
+  },
+  "magic stone": {
+    "school": "Transmutation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "magic weapon": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "magnify gravity": {
+    "school": "Transmutation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "major image": {
+    "school": "Illusion",
+    "level": 3,
+    "ritual": "False"
+  },
+  "mass cure wounds": {
+    "school": "Conjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "mass heal": {
+    "school": "Conjuration",
+    "level": 9,
+    "ritual": "False"
+  },
+  "mass healing word": {
+    "school": "Evocation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "mass polymorph": {
+    "school": "Transmutation",
+    "level": 9,
+    "ritual": "False"
+  },
+  "mass suggestion": {
+    "school": "Enchantment",
+    "level": 6,
+    "ritual": "False"
+  },
+  "maximilian's earthen grasp": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "maze": {
+    "school": "Conjuration",
+    "level": 8,
+    "ritual": "False"
+  },
+  "meld into stone": {
+    "school": "Transmutation",
+    "level": 3,
+    "ritual": "True"
+  },
+  "melf's acid arrow": {
+    "school": "Evocation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "melf's minute meteors": {
+    "school": "Evocation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "mending": {
+    "school": "Transmutation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "mental prison": {
+    "school": "Illusion",
+    "level": 6,
+    "ritual": "False"
+  },
+  "message": {
+    "school": "Transmutation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "meteor swarm": {
+    "school": "Evocation",
+    "level": 9,
+    "ritual": "False"
+  },
+  "mighty fortress": {
+    "school": "Conjuration",
+    "level": 8,
+    "ritual": "False"
+  },
+  "mind blank": {
+    "school": "Abjuration",
+    "level": 8,
+    "ritual": "False"
+  },
+  "mind sliver": {
+    "school": "Enchantment",
+    "level": 0,
+    "ritual": "False"
+  },
+  "mind spike": {
+    "school": "Divination",
+    "level": 2,
+    "ritual": "False"
+  },
+  "minor illusion": {
+    "school": "Illusion",
+    "level": 0,
+    "ritual": "False"
+  },
+  "mirage arcane": {
+    "school": "Illusion",
+    "level": 7,
+    "ritual": "False"
+  },
+  "mirror image": {
+    "school": "Illusion",
+    "level": 2,
+    "ritual": "False"
+  },
+  "mislead": {
+    "school": "Illusion",
+    "level": 5,
+    "ritual": "False"
+  },
+  "misty step": {
+    "school": "Conjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "modify memory": {
+    "school": "Enchantment",
+    "level": 5,
+    "ritual": "False"
+  },
+  "mold earth": {
+    "school": "Transmutation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "moonbeam": {
+    "school": "Evocation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "mordenkainen's faithful hound": {
+    "school": "Conjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "mordenkainen's magnificent mansion": {
+    "school": "Conjuration",
+    "level": 7,
+    "ritual": "False"
+  },
+  "mordenkainen's private sanctum": {
+    "school": "Abjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "mordenkainen's sword": {
+    "school": "Evocation",
+    "level": 7,
+    "ritual": "False"
+  },
+  "motivational speech": {
+    "school": "Enchantment",
+    "level": 3,
+    "ritual": "False"
+  },
+  "move earth": {
+    "school": "Transmutation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "nathair's mischief": {
+    "school": "Illusion",
+    "level": 2,
+    "ritual": "False"
+  },
+  "negative energy flood": {
+    "school": "Necromancy",
+    "level": 5,
+    "ritual": "False"
+  },
+  "nondetection": {
+    "school": "Abjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "nystul's magic aura": {
+    "school": "Illusion",
+    "level": 2,
+    "ritual": "False"
+  },
+  "otiluke's freezing sphere": {
+    "school": "Evocation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "otiluke's resilient sphere": {
+    "school": "Evocation",
+    "level": 4,
+    "ritual": "False"
+  },
+  "otto's irresistible dance": {
+    "school": "Enchantment",
+    "level": 6,
+    "ritual": "False"
+  },
+  "pass without trace": {
+    "school": "Abjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "passwall": {
+    "school": "Transmutation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "phantasmal force": {
+    "school": "Illusion",
+    "level": 2,
+    "ritual": "False"
+  },
+  "phantasmal killer": {
+    "school": "Illusion",
+    "level": 4,
+    "ritual": "False"
+  },
+  "phantom steed": {
+    "school": "Illusion",
+    "level": 3,
+    "ritual": "True"
+  },
+  "planar ally": {
+    "school": "Conjuration",
+    "level": 6,
+    "ritual": "False"
+  },
+  "planar binding": {
+    "school": "Abjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "plane shift": {
+    "school": "Conjuration",
+    "level": 7,
+    "ritual": "False"
+  },
+  "plant growth": {
+    "school": "Transmutation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "poison spray": {
+    "school": "Conjuration",
+    "level": 0,
+    "ritual": "False"
+  },
+  "polymorph": {
+    "school": "Transmutation",
+    "level": 4,
+    "ritual": "False"
+  },
+  "power word heal": {
+    "school": "Evocation",
+    "level": 9,
+    "ritual": "False"
+  },
+  "power word kill": {
+    "school": "Enchantment",
+    "level": 9,
+    "ritual": "False"
+  },
+  "power word pain": {
+    "school": "Enchantment",
+    "level": 7,
+    "ritual": "False"
+  },
+  "power word stun": {
+    "school": "Enchantment",
+    "level": 8,
+    "ritual": "False"
+  },
+  "prayer of healing": {
+    "school": "Evocation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "prestidigitation": {
+    "school": "Transmutation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "primal savagery": {
+    "school": "Transmutation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "primordial ward": {
+    "school": "Abjuration",
+    "level": 6,
+    "ritual": "False"
+  },
+  "prismatic spray": {
+    "school": "Evocation",
+    "level": 7,
+    "ritual": "False"
+  },
+  "prismatic wall": {
+    "school": "Abjuration",
+    "level": 9,
+    "ritual": "False"
+  },
+  "produce flame": {
+    "school": "Conjuration",
+    "level": 0,
+    "ritual": "False"
+  },
+  "programmed illusion": {
+    "school": "Illusion",
+    "level": 6,
+    "ritual": "False"
+  },
+  "project image": {
+    "school": "Illusion",
+    "level": 7,
+    "ritual": "False"
+  },
+  "protection from energy": {
+    "school": "Abjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "protection from evil and good": {
+    "school": "Abjuration",
+    "level": 1,
+    "ritual": "False"
+  },
+  "protection from poison": {
+    "school": "Abjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "psychic scream": {
+    "school": "Enchantment",
+    "level": 9,
+    "ritual": "False"
+  },
+  "pulse wave": {
+    "school": "Evocation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "purify food and drink": {
+    "school": "Transmutation",
+    "level": 1,
+    "ritual": "True"
+  },
+  "pyrotechnics": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "raise dead": {
+    "school": "Necromancy",
+    "level": 5,
+    "ritual": "False"
+  },
+  "rary's telepathic bond": {
+    "school": "Divination",
+    "level": 5,
+    "ritual": "True"
+  },
+  "raulothim's psychic lance": {
+    "school": "Enchantment",
+    "level": 4,
+    "ritual": "False"
+  },
+  "ravenous void": {
+    "school": "Evocation",
+    "level": 9,
+    "ritual": "False"
+  },
+  "ray of enfeeblement": {
+    "school": "Necromancy",
+    "level": 2,
+    "ritual": "False"
+  },
+  "ray of frost": {
+    "school": "Evocation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "ray of sickness": {
+    "school": "Necromancy",
+    "level": 1,
+    "ritual": "False"
+  },
+  "reality break": {
+    "school": "Conjuration",
+    "level": 8,
+    "ritual": "False"
+  },
+  "regenerate": {
+    "school": "Transmutation",
+    "level": 7,
+    "ritual": "False"
+  },
+  "reincarnate": {
+    "school": "Transmutation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "remove curse": {
+    "school": "Abjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "resistance": {
+    "school": "Abjuration",
+    "level": 0,
+    "ritual": "False"
+  },
+  "resurrection": {
+    "school": "Necromancy",
+    "level": 7,
+    "ritual": "False"
+  },
+  "reverse gravity": {
+    "school": "Transmutation",
+    "level": 7,
+    "ritual": "False"
+  },
+  "revivify": {
+    "school": "Conjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "rime's binding ice": {
+    "school": "Evocation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "rope trick": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "sacred flame": {
+    "school": "Evocation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "sanctuary": {
+    "school": "Abjuration",
+    "level": 1,
+    "ritual": "False"
+  },
+  "sapping sting": {
+    "school": "Necromancy",
+    "level": 0,
+    "ritual": "False"
+  },
+  "scatter": {
+    "school": "Conjuration",
+    "level": 6,
+    "ritual": "False"
+  },
+  "scorching ray": {
+    "school": "Evocation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "scrying": {
+    "school": "Divination",
+    "level": 5,
+    "ritual": "False"
+  },
+  "searing smite": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "see invisibility": {
+    "school": "Divination",
+    "level": 2,
+    "ritual": "False"
+  },
+  "seeming": {
+    "school": "Illusion",
+    "level": 5,
+    "ritual": "False"
+  },
+  "sending": {
+    "school": "Evocation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "sequester": {
+    "school": "Transmutation",
+    "level": 7,
+    "ritual": "False"
+  },
+  "shadow blade": {
+    "school": "Illusion",
+    "level": 2,
+    "ritual": "False"
+  },
+  "shadow of moil": {
+    "school": "Necromancy",
+    "level": 4,
+    "ritual": "False"
+  },
+  "shape water": {
+    "school": "Transmutation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "shapechange": {
+    "school": "Transmutation",
+    "level": 9,
+    "ritual": "False"
+  },
+  "shatter": {
+    "school": "Evocation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "shield": {
+    "school": "Abjuration",
+    "level": 1,
+    "ritual": "False"
+  },
+  "shield of faith": {
+    "school": "Abjuration",
+    "level": 1,
+    "ritual": "False"
+  },
+  "shillelagh": {
+    "school": "Transmutation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "shocking grasp": {
+    "school": "Evocation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "sickening radiance": {
+    "school": "Evocation",
+    "level": 4,
+    "ritual": "False"
+  },
+  "silence": {
+    "school": "Illusion",
+    "level": 2,
+    "ritual": "True"
+  },
+  "silent image": {
+    "school": "Illusion",
+    "level": 1,
+    "ritual": "False"
+  },
+  "silvery barbs": {
+    "school": "Enchantment",
+    "level": 1,
+    "ritual": "False"
+  },
+  "simulacrum": {
+    "school": "Illusion",
+    "level": 7,
+    "ritual": "False"
+  },
+  "skill empowerment": {
+    "school": "Transmutation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "skywrite": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "True"
+  },
+  "sleep": {
+    "school": "Enchantment",
+    "level": 1,
+    "ritual": "False"
+  },
+  "sleet storm": {
+    "school": "Conjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "slow": {
+    "school": "Transmutation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "snare": {
+    "school": "Abjuration",
+    "level": 1,
+    "ritual": "False"
+  },
+  "snilloc's snowball swarm": {
+    "school": "Evocation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "soul cage": {
+    "school": "Necromancy",
+    "level": 6,
+    "ritual": "False"
+  },
+  "spare the dying": {
+    "school": "Necromancy",
+    "level": 0,
+    "ritual": "False"
+  },
+  "speak with animals": {
+    "school": "Divination",
+    "level": 1,
+    "ritual": "True"
+  },
+  "speak with dead": {
+    "school": "Necromancy",
+    "level": 3,
+    "ritual": "False"
+  },
+  "speak with plants": {
+    "school": "Transmutation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "spider climb": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "spike growth": {
+    "school": "Transmutation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "spirit guardians": {
+    "school": "Conjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "spirit shroud": {
+    "school": "Necromancy",
+    "level": 3,
+    "ritual": "False"
+  },
+  "spiritual weapon": {
+    "school": "Evocation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "staggering smite": {
+    "school": "Evocation",
+    "level": 4,
+    "ritual": "False"
+  },
+  "steel wind strike": {
+    "school": "Conjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "stinking cloud": {
+    "school": "Conjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "stone shape": {
+    "school": "Transmutation",
+    "level": 4,
+    "ritual": "False"
+  },
+  "stoneskin": {
+    "school": "Abjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "storm sphere": {
+    "school": "Evocation",
+    "level": 4,
+    "ritual": "False"
+  },
+  "storm of vengeance": {
+    "school": "Conjuration",
+    "level": 9,
+    "ritual": "False"
+  },
+  "suggestion": {
+    "school": "Enchantment",
+    "level": 2,
+    "ritual": "False"
+  },
+  "summon aberration": {
+    "school": "Conjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "summon beast": {
+    "school": "Conjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "summon celestial": {
+    "school": "Conjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "summon construct": {
+    "school": "Conjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "summon draconic spirit": {
+    "school": "Conjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "summon elemental": {
+    "school": "Conjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "summon fey": {
+    "school": "Conjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "summon fiend": {
+    "school": "Conjuration",
+    "level": 6,
+    "ritual": "False"
+  },
+  "summon greater demon": {
+    "school": "Conjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "summon lesser demons": {
+    "school": "Conjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "summon shadowspawn": {
+    "school": "Conjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "summon undead": {
+    "school": "Necromancy",
+    "level": 3,
+    "ritual": "False"
+  },
+  "sunbeam": {
+    "school": "Evocation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "sunburst": {
+    "school": "Evocation",
+    "level": 8,
+    "ritual": "False"
+  },
+  "swift quiver": {
+    "school": "Transmutation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "sword burst": {
+    "school": "Conjuration",
+    "level": 0,
+    "ritual": "False"
+  },
+  "symbol": {
+    "school": "Abjuration",
+    "level": 7,
+    "ritual": "False"
+  },
+  "synaptic static": {
+    "school": "Enchantment",
+    "level": 5,
+    "ritual": "False"
+  },
+  "tasha's caustic brew": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "tasha's hideous laughter": {
+    "school": "Enchantment",
+    "level": 1,
+    "ritual": "False"
+  },
+  "tasha's mind whip": {
+    "school": "Enchantment",
+    "level": 2,
+    "ritual": "False"
+  },
+  "tasha's otherworldly guise": {
+    "school": "Transmutation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "telekinesis": {
+    "school": "Transmutation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "telepathy": {
+    "school": "Evocation",
+    "level": 8,
+    "ritual": "False"
+  },
+  "teleport": {
+    "school": "Conjuration",
+    "level": 7,
+    "ritual": "False"
+  },
+  "teleportation circle": {
+    "school": "Conjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "temple of the gods": {
+    "school": "Conjuration",
+    "level": 7,
+    "ritual": "False"
+  },
+  "temporal shunt": {
+    "school": "Transmutation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "tenser's floating disk": {
+    "school": "Conjuration",
+    "level": 1,
+    "ritual": "True"
+  },
+  "tenser's transformation": {
+    "school": "Transmutation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "tether essence": {
+    "school": "Necromancy",
+    "level": 7,
+    "ritual": "False"
+  },
+  "thaumaturgy": {
+    "school": "Transmutation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "thorn whip": {
+    "school": "Transmutation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "thunder step": {
+    "school": "Conjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "thunderclap": {
+    "school": "Evocation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "thunderous smite": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "thunderwave": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "tidal wave": {
+    "school": "Conjuration",
+    "level": 3,
+    "ritual": "False"
+  },
+  "time ravage": {
+    "school": "Necromancy",
+    "level": 9,
+    "ritual": "False"
+  },
+  "time stop": {
+    "school": "Transmutation",
+    "level": 9,
+    "ritual": "False"
+  },
+  "tiny servant": {
+    "school": "Transmutation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "toll the dead": {
+    "school": "Necromancy",
+    "level": 0,
+    "ritual": "False"
+  },
+  "tongues": {
+    "school": "Divination",
+    "level": 3,
+    "ritual": "False"
+  },
+  "transmute rock": {
+    "school": "Transmutation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "transport via plants": {
+    "school": "Conjuration",
+    "level": 6,
+    "ritual": "False"
+  },
+  "tree stride": {
+    "school": "Conjuration",
+    "level": 5,
+    "ritual": "False"
+  },
+  "true polymorph": {
+    "school": "Transmutation",
+    "level": 9,
+    "ritual": "False"
+  },
+  "true resurrection": {
+    "school": "Necromancy",
+    "level": 9,
+    "ritual": "False"
+  },
+  "true seeing": {
+    "school": "Divination",
+    "level": 6,
+    "ritual": "False"
+  },
+  "true strike": {
+    "school": "Divination",
+    "level": 0,
+    "ritual": "False"
+  },
+  "tsunami": {
+    "school": "Conjuration",
+    "level": 8,
+    "ritual": "False"
+  },
+  "unseen servant": {
+    "school": "Conjuration",
+    "level": 1,
+    "ritual": "True"
+  },
+  "vampiric touch": {
+    "school": "Necromancy",
+    "level": 3,
+    "ritual": "False"
+  },
+  "vicious mockery": {
+    "school": "Enchantment",
+    "level": 0,
+    "ritual": "False"
+  },
+  "vitriolic sphere": {
+    "school": "Evocation",
+    "level": 4,
+    "ritual": "False"
+  },
+  "vortex warp": {
+    "school": "Conjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "wall of fire": {
+    "school": "Evocation",
+    "level": 4,
+    "ritual": "False"
+  },
+  "wall of force": {
+    "school": "Evocation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "wall of ice": {
+    "school": "Evocation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "wall of light": {
+    "school": "Evocation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "wall of sand": {
+    "school": "Evocation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "wall of stone": {
+    "school": "Evocation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "wall of thorns": {
+    "school": "Conjuration",
+    "level": 6,
+    "ritual": "False"
+  },
+  "wall of water": {
+    "school": "Evocation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "warding bond": {
+    "school": "Abjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "warding wind": {
+    "school": "Evocation",
+    "level": 2,
+    "ritual": "False"
+  },
+  "water breathing": {
+    "school": "Transmutation",
+    "level": 3,
+    "ritual": "True"
+  },
+  "water walk": {
+    "school": "Transmutation",
+    "level": 3,
+    "ritual": "True"
+  },
+  "watery sphere": {
+    "school": "Conjuration",
+    "level": 4,
+    "ritual": "False"
+  },
+  "web": {
+    "school": "Conjuration",
+    "level": 2,
+    "ritual": "False"
+  },
+  "weird": {
+    "school": "Illusion",
+    "level": 9,
+    "ritual": "False"
+  },
+  "whirlwind": {
+    "school": "Evocation",
+    "level": 7,
+    "ritual": "False"
+  },
+  "wind walk": {
+    "school": "Transmutation",
+    "level": 6,
+    "ritual": "False"
+  },
+  "wind wall": {
+    "school": "Evocation",
+    "level": 3,
+    "ritual": "False"
+  },
+  "wish": {
+    "school": "Conjuration",
+    "level": 9,
+    "ritual": "False"
+  },
+  "witch bolt": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "wither and bloom": {
+    "school": "Necromancy",
+    "level": 2,
+    "ritual": "False"
+  },
+  "word of radiance": {
+    "school": "Evocation",
+    "level": 0,
+    "ritual": "False"
+  },
+  "word of recall": {
+    "school": "Conjuration",
+    "level": 6,
+    "ritual": "False"
+  },
+  "wrath of nature": {
+    "school": "Evocation",
+    "level": 5,
+    "ritual": "False"
+  },
+  "wrathful smite": {
+    "school": "Evocation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "wristpocket": {
+    "school": "Conjuration",
+    "level": 2,
+    "ritual": "True"
+  },
+  "zephyr strike": {
+    "school": "Transmutation",
+    "level": 1,
+    "ritual": "False"
+  },
+  "zone of truth": {
+    "school": "Enchantment",
+    "level": 2,
+    "ritual": "False"
+  }
+}
